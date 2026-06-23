@@ -1,15 +1,11 @@
-# =============================================
-# Starship Configuration
-# =============================================
-
 format = """$directory$git_branch$git_status$kubernetes$character"""
 
-# Directory (shows current folder)
+# Directory
 [directory]
 truncation_length = 3
 format = "[$path]($style) "
 
-# Git Branch
+# Git Branch + Status
 [git_branch]
 format = "[$branch]($style) "
 style = "bold purple"
@@ -18,19 +14,19 @@ style = "bold purple"
 format = "([ $all_status]($style) )"
 style = "bold red"
 
-# Kubernetes Context
+# Kubernetes
 [kubernetes]
 format = "[$symbol$context( \($namespace\))]($style) "
 style = "bold cyan"
 symbol = "☸ "
-
-# Only show kubernetes when in a folder with k8s files or context is set
 disabled = false
 
-# Character (prompt symbol)
+# Prompt symbol
 [character]
 success_symbol = "[➜](bold green)"
 error_symbol = "[✗](bold red)"
+
+Save the file and reload Starship:
 
 
 echo 'eval "$(starship init bash)"' >> ~/.bashrc
