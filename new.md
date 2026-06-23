@@ -31,3 +31,6 @@ disabled = false
 [character]
 success_symbol = "[➜](bold green)"
 error_symbol = "[✗](bold red)"
+
+
+echo 'eval "$(starship init bash)"' >> ~/.bashrc
